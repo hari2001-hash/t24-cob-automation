@@ -1,0 +1,118 @@
+@import '/public/globalStyle.scss';
+.container-flod{
+    margin-top: -2rem;
+    background-image: url('../Login/assests/bigbg.jpeg');
+    background-size: cover;
+    height: 100vh;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    font-family: $font-family;
+    background-repeat: no-repeat;
+    .row{
+        font-size: $font-size;
+        .img-content{
+             
+            height: 28rem;
+            // background-color: $white-color;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            .ASP{
+                // border: 2px solid red;
+                //  height: 30rem;
+            }
+        }
+        .login-content{
+            // margin-top:5rem ;
+            // height: 28rem;
+            margin-top:7rem ;
+            // background-color: white;
+            // -webkit-backdrop-filter: blur(50px);
+            backdrop-filter: blur(5px);
+            border-radius: 7px;
+                        // border-left: 1px solid $primary-color;
+            // border-right: 1px solid $primary-color;
+            // border: 2px solid red;
+            .banner{
+                .borderclass{
+                    // height: 5rem;
+                    // border-right: 2px solid $pink-color;
+                }
+                .ASPlogo{
+                    height: 3.5rem;
+                }
+            }
+            .login-head{
+                h2{
+                    color: $primary-color;
+                    margin-bottom: 0px;
+                    margin-top: 0px;
+                    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                }
+            }
+           
+                .input-box{
+                    border-bottom: 1px solid $primary-color;
+                    display: flex;
+                        align-items: center;
+                    input{
+                        padding: 3px;
+                        display: flex;
+                        align-items: center;
+                        &:focus{
+                            outline: none;
+                        }
+                    }
+                    svg{
+                        padding: 0;
+                    }
+                }
+           
+            .buttons{
+                .login-btn{
+                    background-color: #D9863A;
+                    font-weight: 700;
+                    color: $white-color;
+                    border-radius: 3px;
+                    &:hover{
+                        box-shadow: 0px 0.3px 7px 2px $primary-shadow-color;
+                    }
+                }
+                .Reset-btn{
+                    background-color: $white-color;
+                    font-weight: 700;
+                    color: $primary-color;
+                    border-radius: 3px;
+                    color:#D9863A;
+                    border:1px solid $primary-color;
+                    &:hover{
+                        box-shadow: 0px 0.3px 7px 2px $primary-shadow-color;
+                    }
+                }
+            }
+            .banner-btm{
+                height: 6.5rem;
+                background-size: contain;
+                background-repeat: no-repeat;
+                background-image: url('../Login/assests/bannerbottom.png');
+            }
+           
+        }
+    }
+}
+.error-message{
+    color: red;
+    font-size: 15px;
+}
+
+.fb{
+    color:blue ;
+}
+
+
+
+// .text-center
+//  {
+//     text-align: center !important;
+//     font-size: 2rem;
+//  }

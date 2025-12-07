@@ -1,0 +1,7 @@
+.topNavcContent {
+  display: flex;
+  flex-wrap: nowrap;          /* prevent wrapping */
+  align-items: center;        /* vertical center */
+  justify-content: flex-end;  /* keep aligned right */
+  gap: 16px;                  /* spacing between items */
+}

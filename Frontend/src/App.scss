@@ -1,0 +1,10 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+@import '/public/globalStyle.scss';
+.content{
+    width: 100% !important;
+}
+.top-navbar{
+    background-color: $white-color;
+}
